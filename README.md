@@ -15,7 +15,7 @@ An AI-native technology portfolio exploring software, intelligent systems and cr
 
 ## Overview
 
-DILUX LANE — SYSTEMS presents selected software projects, case studies and the AI-assisted workflow behind Zyberlane. It uses an animated opening, a hero-to-sidebar transition and liquid WebGL effects, and it separates client work, prototypes and concepts from released products.
+DILUX LANE — SYSTEMS presents selected software projects, case studies and the AI-assisted workflow behind Zyberlane. It uses an animated opening, a hero-to-sidebar transition and liquid WebGL effects, and it separates client work, prototypes and early visuals from released products.
 
 ## Project Details
 
@@ -24,7 +24,7 @@ DILUX LANE — SYSTEMS presents selected software projects, case studies and the
 | Project | DILUX LANE — SYSTEMS |
 | Category | Personal developer portfolio |
 | Type | Personal adaptation of a permitted design reference |
-| Adapted by | Dilux Lane / Zyberlane |
+| Adapted by | Zyberlane |
 | Status | Live |
 | Source Code | Private |
 
@@ -70,7 +70,7 @@ through this showcase.
 
 - This portfolio is a personalized adaptation of a design and implementation by Daniel Kiss (https://github.com/kissdaniell/danielkiss.hu, https://danielkiss.hu/), credited. Permission was obtained by Dilux, is recorded in the source repository and does not replace any third-party rights. It is not a license for others to reuse the reference design.
 - The original visual direction and animation system are not presented as Dilux's original design work.
-- Presentation: Dilux Lane / Zyberlane.
+- Presentation: Zyberlane.
 
 ---
 
