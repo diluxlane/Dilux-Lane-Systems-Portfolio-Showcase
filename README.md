@@ -15,7 +15,7 @@ An AI-native technology portfolio exploring software, intelligent systems and cr
 
 ## Overview
 
-DILUX LANE — SYSTEMS presents selected software projects, case studies and the AI-assisted workflow behind Zyberlane. It uses an animated opening, a hero-to-sidebar transition and liquid WebGL effects, and it separates client work, prototypes and early visuals from released products.
+DILUX LANE — SYSTEMS presents selected software projects, case studies and the AI-assisted workflow behind Zyberlane. It uses an animated opening, a hero-to-sidebar transition and liquid WebGL effects, and it separates client work, prototypes and concepts from released products.
 
 ## Project Details
 
